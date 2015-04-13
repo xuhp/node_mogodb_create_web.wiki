@@ -1,4 +1,4 @@
-感谢Scott的精彩视频（http://www.imooc.com/comment/75），以下是视频的学习笔记。
+感谢Scott的精彩视频 (http://www.imooc.com/comment/75) ,以下是视频的学习笔记。
 
 - 项目前期准备
 - 项目前后端流程打通
