@@ -1,1 +1,1 @@
-[爱生活*爱前端](http://xuhp.github.io/)
+<a href="http://xuhp.github.io/" target="_blank">爱生活*爱前端</a>
