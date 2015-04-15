@@ -1,1 +1,1 @@
-<a href="http://xuhp.github.io/" target="_blank">爱生活*爱前端</a>
+**快速通道：**<a href="http://xuhp.github.io/" target="_blank">爱生活*爱前端</a>
